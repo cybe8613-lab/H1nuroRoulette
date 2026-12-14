@@ -1,0 +1,15 @@
+name: H1nuroRoulette
+version: '${project.version}'
+main: ru.h1nuroroulette.H1nuroRoulette
+api-version: '1.21.11'
+description: Рулетка на донаты
+commands:
+  droulette:
+    description: Управление рулеткой на донат
+    usage: /droulette <start [донат]|stop|reload>
+    aliases: [h1nuroroulette, ruletka]
+permissions:
+  h1nuroroulette.admin:
+    description: Доступ к управлению рулеткой
+    default: op
+    
