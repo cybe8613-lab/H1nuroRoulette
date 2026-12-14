@@ -1,0 +1,29 @@
+# Заголовок рулетки (поддерживаются цвета через &)
+title: "&6&lРУЛЕТКА НА ДОНАТ"
+
+# Команда выдачи доната победителю (выполняется от консоли)
+# {player} - ник победителя, {group} - группа LuckPerms
+# "parent add" добавляет группу, "parent set" заменяет все группы
+command: "lp user {player} parent add {group}"
+
+# Анимация: сколько "прокруток" и как быстро замедляется
+spin:
+  steps: 35
+
+# Сообщение в чат при победе. {player} и {donate}
+broadcast: "&6[Рулетка] &fПобедитель: &e{player} &f- донат {donate}&f!"
+
+# Список донатов: ключ - то, что пишется в /droulette start <ключ>
+donates:
+  dadmin:
+    name: "&cD.ADMIN"
+    group: "dadmin"
+  dmoder:
+    name: "&9D.MODER"
+    group: "dmoder"
+  ghost:
+    name: "&fGHOST"
+    group: "ghost"
+  dkpowner:
+    name: "&4D.KPOWNER"
+    group: "dkpowner"
